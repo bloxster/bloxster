@@ -1,5 +1,3 @@
-### Gianni M.
-
 Senior mechanical designer with 30 years in packaging machinery, based in Ticino, Switzerland., with a passion for AI and coding.
 
 Alongside engineering, I write documentation and build content tooling for open-source projects:
@@ -9,5 +7,3 @@ Alongside engineering, I write documentation and build content tooling for open-
 - **[eidoo](https://github.com/bloxster/eidoo)**: an Italian-language wallet guide I created (not mantained).
 
 What ties it together: clear writing, careful checks, and real people reviewing before anything ships. The same discipline as a good drawing release.
-
-[LinkedIn](https://www.linkedin.com/in/gianni-m-64609246)
